@@ -95,5 +95,3 @@ inoremap <silent><expr> <S-Tab>
 
 " Abre o explorador de arquivos
 nnoremap <C-m> :NERDTreeToggle<CR>
-
-
